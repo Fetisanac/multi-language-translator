@@ -39,7 +39,7 @@ Projeyi bilgisayarınızda çalıştırmak için:
     ```
 
 ## 📸 Ekran Görüntüleri
-![alt text](image.png)
+![uygulama ekran görüntüsü](image.png)
 
 ## 🤝 İletişim
 Geliştirici: **Feti Sanaç**
